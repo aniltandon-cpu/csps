@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us — CSPS Chatnaya Sethi Public School</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Nunito:wght@400;600;700&family=Poppins:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+      .hero-banner { background: var(--primary-red); color: white; padding: 60px 0; text-align: center; }
+      .breadcrumb { margin-top: 10px; font-size: 0.9rem; }
+      .breadcrumb a { color: rgba(255,255,255,0.8); }
+      .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+      .map-container { border: 5px solid var(--primary-red); border-radius: 8px; overflow: hidden; height: 100%; min-height: 400px; }
+      .contact-info-list li { margin-bottom: 25px; display: flex; gap: 15px; }
+      .contact-info-list i { font-size: 1.5rem; color: var(--primary-red); margin-top: 5px; }
+      .contact-form { background: white; padding: 40px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); border-radius: 8px; border-top: 5px solid var(--primary-red); margin-top: 60px; }
+      .form-group { margin-bottom: 20px; }
+      .form-group label { display: block; margin-bottom: 8px; font-weight: 700; color: var(--primary-red); }
+      .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 4px; font-family: inherit; }
+    </style>
+  <link rel="stylesheet" crossorigin href="/assets/style-C1Ysnx4u.css">
+</head>
+<body>
+
+    <div class="hero-banner">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <div class="breadcrumb">
+          <a href="index.html">Home</a> > <span>Contact Us</span>
+        </div>
+      </div>
+    </div>
+
+    <section>
+      <div class="container contact-grid">
+        <div>
+          <h2 style="margin-bottom: 30px; color: var(--primary-red);">Get in Touch</h2>
+          <ul class="contact-info-list" style="list-style: none;">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h3 style="color: var(--body-charcoal);">Our Location</h3>
+                <p>CSPS Chatnaya Sethi Public School,<br>Sector 15, Rohini, Delhi - 110085</p>
+              </div>
+            </li>
+            <li>
+              <i class="fas fa-phone-alt"></i>
+              <div>
+                <h3 style="color: var(--body-charcoal);">Phone Numbers</h3>
+                <p>Office: +91-98110 54101<br>Admission: +91-11 2789 4582</p>
+              </div>
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h3 style="color: var(--body-charcoal);">Email Address</h3>
+                <p>contact@csps.edu.in<br>admissions@csps.edu.in</p>
+              </div>
+            </li>
+            <li>
+              <i class="fas fa-clock"></i>
+              <div>
+                <h3 style="color: var(--body-charcoal);">School Hours</h3>
+                <p>Monday – Saturday, 8:00 AM – 1:00 PM<br>(Closed on Sundays and Public Holidays)</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="map-container">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13998.63870879555!2d77.1130691!3d28.7118534!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d0160a370e0a3%3A0xea5358044237190e!2sRohini%20Sector%2015!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="contact-form">
+          <h2 style="margin-bottom: 30px; text-align: center;">Send Us a Message</h2>
+          <form>
+            <div class="contact-grid" style="grid-template-columns: 1fr 1fr; gap: 20px;">
+              <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="Your phone number" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="Your email" required>
+            </div>
+            <div class="form-group">
+              <label>Subject</label>
+              <input type="text" placeholder="How can we help?" required>
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea rows="6" placeholder="Your message here..."></textarea>
+            </div>
+            <button type="submit" class="btn-enquiry" style="width: 100%; border: none; cursor: pointer;">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <script src="components.js"></script>
+</body>
+</html>

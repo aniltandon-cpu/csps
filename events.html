@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events & Celebrations — CSPS Delhi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Nunito:wght@400;600;700&family=Poppins:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+      .hero-banner { background: var(--primary-red); color: white; padding: 60px 0; text-align: center; }
+      .breadcrumb { margin-top: 10px; font-size: 0.9rem; }
+      .breadcrumb a { color: rgba(255,255,255,0.8); }
+      .feature-box { border: 2px solid var(--primary-red); padding: 50px; border-radius: 12px; background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.05); margin-bottom: 60px; text-align: center; }
+      .event-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+      .event-card { background: white; border-top: 4px solid var(--primary-red); border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); overflow: hidden; position: relative; }
+      .event-date { position: absolute; top: 20px; right: 20px; background: var(--primary-red); color: white; padding: 10px; border-radius: 4px; text-align: center; }
+      .event-date strong { display: block; font-size: 1.2rem; }
+      .event-content { padding: 30px; margin-top: 20px; }
+      .event-content h3 { margin-bottom: 15px; }
+    </style>
+</head>
+<body>
+
+    <div class="hero-banner">
+      <div class="container">
+        <h1>Events & Celebrations</h1>
+        <div class="breadcrumb">
+          <a href="index.html">Home</a> > <span>Events</span>
+        </div>
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+        <div class="feature-box">
+          <h2 style="color: var(--primary-red); font-size: 2.5rem; margin-bottom: 20px;">CSPS Summer Camp 2025</h2>
+          <p>Age: 2–10 Years | Starting: 20th May | Duration: 4 Weeks | Transport Available</p>
+          <a href="downloads.html" class="btn-enquiry" style="margin-top: 30px; display: inline-block;">Download Summer Camp Flyer</a>
+        </div>
+
+        <h2 class="section-title">Upcoming & Past Events</h2>
+        <div class="event-grid">
+          <!-- Event 1 -->
+          <div class="event-card">
+            <div class="event-date">01<strong>NOV</strong></div>
+            <div class="event-content">
+              <h3>Kids Picnic</h3>
+              <p>A fun-filled day out to put classroom learning into practical experiences and help children grow.</p>
+            </div>
+          </div>
+          <!-- Event 2 -->
+          <div class="event-card">
+            <div class="event-date">23<strong>DEC</strong></div>
+            <div class="event-content">
+              <h3>Christmas Carnival</h3>
+              <p>Decoration, gifts, feast — everything related to Christmas celebrated with fun & passion.</p>
+            </div>
+          </div>
+          <!-- Event 3 -->
+          <div class="event-card">
+            <div class="event-date">03<strong>OCT</strong></div>
+            <div class="event-content">
+              <h3>Diwali Celebration</h3>
+              <p>Fanfare to keep traditions alive with prayers, diyas, rangoli and sweets.</p>
+            </div>
+          </div>
+          <!-- Event 4 -->
+          <div class="event-card">
+            <div class="event-date">MAR<strong>2025</strong></div>
+            <div class="event-content">
+              <h3>Annual Sports Day</h3>
+              <p>Physical activities, races and games for budding athletes. Organised to build sportsman spirit.</p>
+            </div>
+          </div>
+          <!-- Event 5 -->
+          <div class="event-card">
+            <div class="event-date">DEC<strong>2024</strong></div>
+            <div class="event-content">
+              <h3>Annual Day</h3>
+              <p>A grand show of talent with songs, skits, poems and plays performed by children on stage.</p>
+            </div>
+          </div>
+          <!-- Event 6 -->
+          <div class="event-card">
+            <div class="event-date">26<strong>JAN</strong></div>
+            <div class="event-content">
+              <h3>Republic Day</h3>
+              <p>Flag hoisting and patriotic cultural programme to celebrate our nation's spirit.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="components.js"></script>
+</body>
+</html>

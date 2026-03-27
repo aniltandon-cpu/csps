@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Downloads — CSPS Delhi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Nunito:wght@400;600;700&family=Poppins:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+      .hero-banner { background: var(--primary-red); color: white; padding: 60px 0; text-align: center; }
+      .breadcrumb { margin-top: 10px; font-size: 0.9rem; }
+      .breadcrumb a { color: rgba(255,255,255,0.8); }
+      .download-table { width: 100%; border-collapse: collapse; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+      .download-table th { background: var(--primary-red); color: white; padding: 15px; text-align: left; }
+      .download-table td { padding: 15px; border-bottom: 1px solid #eee; background: white; transition: 0.3s; }
+      .download-table tr:nth-child(even) td { background: var(--light-red-tint); }
+      .download-table tr:hover td { background: #fee; }
+      .btn-download { display: inline-flex; align-items: center; gap: 8px; background: var(--primary-red); color: white; padding: 8px 15px; border-radius: 4px; font-weight: 700; font-size: 14px; }
+      .btn-download:hover { background: var(--dark-red); }
+    </style>
+</head>
+<body>
+
+    <div class="hero-banner">
+      <div class="container">
+        <h1>Downloads</h1>
+        <div class="breadcrumb">
+          <a href="index.html">Home</a> > <span>Downloads</span>
+        </div>
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+        <h2 class="section-title">Important Documents</h2>
+        <table class="download-table">
+          <thead>
+            <tr>
+              <th>Document</th>
+              <th>Description</th>
+              <th>Format</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Admission Form 2025–26</td>
+              <td>Official admission form for external admissions</td>
+              <td>PDF</td>
+              <td><a href="#" class="btn-download"><i class="fas fa-download"></i> Download</a></td>
+            </tr>
+            <tr>
+              <td>Summer Camp Flyer 2025</td>
+              <td>Details about summer camp activities & fees</td>
+              <td>PDF</td>
+              <td><a href="#" class="btn-download"><i class="fas fa-download"></i> Download</a></td>
+            </tr>
+            <tr>
+              <td>Fee Structure 2025–26</td>
+              <td>Programme-wise fee details for all classes</td>
+              <td>PDF</td>
+              <td><a href="#" class="btn-download"><i class="fas fa-download"></i> Download</a></td>
+            </tr>
+            <tr>
+              <td>School Almanac</td>
+              <td>Calendar of events, holidays and monthly themes</td>
+              <td>PDF</td>
+              <td><a href="#" class="btn-download"><i class="fas fa-download"></i> Download</a></td>
+            </tr>
+            <tr>
+              <td>Parent Handbook</td>
+              <td>School rules, timings, guidelines and policy</td>
+              <td>PDF</td>
+              <td><a href="#" class="btn-download"><i class="fas fa-download"></i> Download</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <script src="components.js"></script>
+</body>
+</html>
